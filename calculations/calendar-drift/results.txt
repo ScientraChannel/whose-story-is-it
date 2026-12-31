@@ -1,0 +1,43 @@
+A. Real season dates in the calendar people used (Julian until 1582)
+   -44 spring Mar 23, winter solstice Dec 23  | Gregorian equivalent Mar 21, Dec 21
+   274 spring Mar 21, winter solstice Dec 21  | Gregorian equivalent Mar 21, Dec 21
+   325 spring Mar 20, winter solstice Dec 20  | Gregorian equivalent Mar 21, Dec 21
+   354 spring Mar 20, winter solstice Dec 20  | Gregorian equivalent Mar 21, Dec 21
+  1079 spring Mar 15, winter solstice Dec 15  | Gregorian equivalent Mar 21, Dec 21
+  1582 spring Mar 11, winter solstice Dec 12  | Gregorian equivalent Mar 21, Dec 22
+B. Dec 25 Julian = Gregorian date: [(-3, 'Dec 23'), (1, 'Dec 23'), (274, 'Dec 25'), (354, 'Dec 26'), (1582, 'Jan 4'), (1751, 'Jan 5'), (2026, 'Jan 7')]
+   Apr 23 Julian 2026 = May 6
+C. 365-day Egyptian year: day 2 of the five extra days (birthday of Horus the Elder). Anchor 1 Thoth 747 BC = Feb 26 J
+ -2780 birthday Jul 15 J; solstices that year Jan 11 J
+ -1500 birthday Aug 29 J; solstices that year Jan 2 J
+ -1000 birthday Apr 26 J; solstices that year Dec 29 J
+  -600 birthday Jan 17 J; solstices that year Dec 27 J
+  -550 birthday Jan 4 J; solstices that year Dec 27 J
+  -500 birthday Dec 22 J; solstices that year Dec 26 J
+  -450 birthday Dec 10 J; solstices that year Dec 26 J
+  -400 birthday Nov 27 J; solstices that year Dec 25 J
+  -237 birthday Oct 18 J; solstices that year Dec 25 J
+   -25 birthday Aug 26 J; solstices that year Dec 23 J
+   closest to the solstice in astronomical year -518
+D. 365-day Persian year, 1 Farvardin. Anchor Jun 16 632 J (Yazdegerd III)
+   400 Nowruz Aug 13 J; spring equinox Mar 19 J
+   500 Nowruz Jul 19 J; spring equinox Mar 18 J
+   632 Nowruz Jun 16 J; spring equinox Mar 17 J
+   800 Nowruz May 5 J; spring equinox Mar 16 J
+   900 Nowruz Apr 10 J; spring equinox Mar 15 J
+  1000 Nowruz Mar 16 J; spring equinox Mar 14 J
+  1006 Nowruz Mar 15 J; spring equinox Mar 15 J
+  1079 Nowruz Feb 25 J; spring equinox Mar 15 J
+E. 13 Farvardin (Tehran, new year is the day whose noon follows the equinox)
+   [(2020, 'Apr 1'), (2021, 'Apr 2'), (2022, 'Apr 2'), (2023, 'Apr 2'), (2024, 'Apr 1'), (2025, 'Apr 2'), (2026, 'Apr 2'), (2027, 'Apr 2'), (2028, 'Apr 1'), (2029, 'Apr 1'), (2030, 'Apr 2'), (2031, 'Apr 2')]
+F. Stars and the December sunrise, latitude 31.7 N
+ -2999 Sirius highest at midnight Dec 4 (-41 days from solstice); at solstice rises -0.8 h from sunset at azimuth 117 (Sun 119); altitude at sunrise -61
+        miss of belt-Sirius line from sunrise point, best hour, degrees: -60d:0.0 -40d:0.0 -20d:0.0 -10d:0.0 +0d:1.7 +4d:2.6 +10d:3.9 +20d:6.2 +40d:10.7
+  -999 Sirius highest at midnight Dec 11 (-19 days from solstice); at solstice rises +0.3 h from sunset at azimuth 110 (Sun 118); altitude at sunrise -41
+        miss of belt-Sirius line from sunrise point, best hour, degrees: -60d:7.1 -40d:0.0 -20d:0.0 -10d:0.0 +0d:0.0 +4d:0.0 +10d:0.0 +20d:0.0 +40d:2.4
+    -3 Sirius highest at midnight Dec 13 (-10 days from solstice); at solstice rises +1.0 h from sunset at azimuth 109 (Sun 118); altitude at sunrise -31
+        miss of belt-Sirius line from sunrise point, best hour, degrees: -60d:5.7 -40d:0.0 -20d:0.0 -10d:0.0 +0d:0.0 +4d:0.0 +10d:1.6 +20d:5.0 +40d:10.2
+   354 Sirius highest at midnight Dec 15 (-6 days from solstice); at solstice rises +1.3 h from sunset at azimuth 109 (Sun 118); altitude at sunrise -27
+        miss of belt-Sirius line from sunrise point, best hour, degrees: -60d:5.5 -40d:0.0 -20d:0.0 -10d:0.0 +0d:0.0 +4d:0.0 +10d:1.0 +20d:5.9 +40d:13.0
+  2026 Sirius highest at midnight Jan 1 (+10 days from solstice); at solstice rises +2.5 h from sunset at azimuth 110 (Sun 118); altitude at sunrise -12
+        miss of belt-Sirius line from sunrise point, best hour, degrees: -60d:6.6 -40d:0.1 -20d:0.1 -10d:0.0 +0d:0.0 +4d:0.0 +10d:0.1 +20d:2.2 +40d:16.6
